@@ -79,7 +79,8 @@ h2::after{content:'';display:block;width:28px;height:1px;background:var(--accent
 .thumbs img.on{opacity:1;border-color:#5A6B53}
 .venue{font-family:'Gowun Batang',serif;font-size:18px;font-weight:700;color:var(--ink2)}
 .addr{color:var(--muted);font-size:14.5px}
-#map{margin:20px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#E7EAE0;min-height:260px;display:flex;align-items:center;justify-content:center}
+#map{margin:20px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#E7EAE0;height:260px}
+.root_daum_roughmap .wrap_controllers,.root_daum_roughmap .wrap_map .map_control{display:none!important}
 #map a{color:var(--accent)}
 .btnrow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
 .btn{display:block;text-align:center;background:#F3F4EE;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:10px 4px;font-size:13.5px;text-decoration:none;cursor:pointer;font-family:inherit}
@@ -182,7 +183,7 @@ footer .big{font-family:'Gowun Batang',serif;font-size:18px;color:var(--ink2)}
     <div id="map"><div id="daumRoughmapContainer1798809134271" class="root_daum_roughmap root_daum_roughmap_landing" style="width:100%"></div></div>
     <script charset="UTF-8" class="daum_roughmap_loader_script" src="https://ssl.daumcdn.net/dmaps/map_js_init/roughmapLoader.js"></script>
     <script charset="UTF-8">
-      new daum.roughmap.Lander({timestamp:"1798809134271",key:"72o2taepadv",mapWidth:"640",mapHeight:"360"}).render();
+      new daum.roughmap.Lander({timestamp:"1798809134271",key:"72o2taepadv",mapWidth:"640",mapHeight:"260"}).render();
     </script>
     <div class="btnrow">
       <button class="btn" type="button" data-copy="대구 수성구 유니버시아드로 180">주소 복사</button>
