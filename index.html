@@ -418,8 +418,8 @@ document.querySelectorAll('.chips').forEach(group=>{
     rsvpState[group.dataset.group]=chip.dataset.v;
   });
 });
-function closeRsvp(){ $('#rsvpBack').classList.remove('show'); localStorage.setItem('rsvpDoneV2','1'); }
-if(!localStorage.getItem('rsvpDoneV2')) setTimeout(()=>$('#rsvpBack').classList.add('show'),600);
+function closeRsvp(){ $('#rsvpBack').classList.remove('show'); localStorage.setItem('rsvpDoneV3','1'); }
+if(!localStorage.getItem('rsvpDoneV3')) setTimeout(()=>$('#rsvpBack').classList.add('show'),600);
 $('#rsvpClose').onclick=closeRsvp;
 $('#rsvpForm').addEventListener('submit',async e=>{
   e.preventDefault();
