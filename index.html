@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>김남우 ♥ 김도영 결혼합니다</title>
+<meta name="description" content="2027년 3월 27일 토요일 오후 5시 30분, 대구스타디움컨벤션 야외 테라스 홀 3층">
+<meta property="og:type" content="website">
+<meta property="og:title" content="김남우 ♥ 김도영 결혼합니다">
+<meta property="og:description" content="2027년 3월 27일 토요일 오후 5시 30분 · 대구스타디움컨벤션 야외 테라스 홀 3층">
+<meta property="og:image" content="./assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="./assets/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F4EE;--ink:#2F3A2B;--accent:#5A6B53;--card:#FBFCF7;--line:#D8DCCB;--muted:#6E7A67}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Gowun Dodum',sans-serif;line-height:1.7;overflow-x:hidden}
+.wrap{max-width:480px;margin:0 auto;padding:0 22px 60px;position:relative}
+h1,h2,.serif{font-family:'Gowun Batang',serif}
+section{padding:56px 0 8px;text-align:center}
+.eyebrow{letter-spacing:.35em;font-size:11px;color:var(--accent);text-transform:uppercase}
+h2{font-size:24px;font-weight:700;margin:8px 0 22px}
+.divider{width:36px;height:1px;background:var(--accent);margin:14px auto;opacity:.6}
+/* petals */
+#petals{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
+.petal{position:absolute;top:-24px;width:12px;height:12px;background:radial-gradient(circle at 30% 30%,#FBE3EA,#F3B8C6);border-radius:80% 0 80% 0;opacity:.75;animation:fall linear infinite}
+@keyframes fall{0%{transform:translate(0,-24px) rotate(0)}100%{transform:translate(-70px,105vh) rotate(340deg)}}
+/* music */
+#musicBtn{position:fixed;top:14px;right:14px;z-index:60;width:42px;height:42px;border:1px solid var(--line);background:rgba(251,252,247,.92);color:var(--muted);border-radius:50%;padding:0;font-family:inherit;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(47,58,43,.12);display:flex;align-items:center;justify-content:center}
+#musicBtn .note{position:relative;display:inline-block}
+#musicBtn.off .note::after{content:'';position:absolute;left:-4px;right:-4px;top:50%;height:2px;background:currentColor;transform:rotate(-35deg);border-radius:2px}
+#musicBtn.playing{background:var(--accent);border-color:var(--accent);color:#FBFCF7}
+#musicBtn.playing .note{animation:noteBob 1s ease-in-out infinite}
+@keyframes noteBob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-2px) rotate(6deg)}}
+#yt{position:fixed;width:1px;height:1px;opacity:0;pointer-events:none;left:-10px;top:-10px}
+/* cover */
+.cover{padding-top:64px}
+.cover .date{letter-spacing:.3em;font-size:13px;color:var(--muted)}
+.cover h1{font-size:30px;margin:10px 0 4px}
+.cover .names{font-size:17px;color:var(--accent)}
+.main-photo{width:min(82vw,360px);aspect-ratio:1;border-radius:50%;object-fit:cover;display:block;margin:30px auto 8px;border:6px solid #fff;box-shadow:0 10px 34px rgba(90,107,83,.28);user-select:none;-webkit-user-drag:none}
+.cover .when{margin-top:18px;font-size:16px}
+.cover .where{color:var(--muted);font-size:14px}
+.dday{display:inline-block;margin-top:18px;background:var(--accent);color:#fff;border-radius:999px;padding:6px 18px;font-size:14px}
+/* greeting */
+.greeting p{font-family:'Gowun Batang',serif;font-size:16.5px;line-height:2.05}
+.parents{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 8px;display:flex;flex-direction:column;justify-content:center;min-height:118px}
+.pcard .role{font-size:12px;color:var(--accent);letter-spacing:.2em}
+.pcard .who{font-size:13px;color:var(--muted);white-space:nowrap}
+.pcard .name{font-family:'Gowun Batang',serif;font-size:19px;font-weight:700;margin-top:4px}
+/* calendar */
+.cal{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 14px}
+.cal table{width:100%;border-collapse:collapse;font-size:14px}
+.cal th{color:var(--accent);font-weight:400;padding:6px 0}
+.cal td{padding:7px 0;color:var(--muted)}
+.cal td.hit{color:#fff}
+.cal td.hit span{background:var(--accent);border-radius:50%;display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center}
+/* gallery */
+.stage{position:relative;border-radius:16px;overflow:hidden;background:#E7EAE0;aspect-ratio:4/5}
+.stage img{width:100%;height:100%;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:none;background:rgba(251,252,247,.88);color:var(--accent);font-size:20px;cursor:pointer;line-height:1}
+.nav.prev{left:10px}.nav.next{right:10px}
+.counter{position:absolute;right:12px;bottom:10px;background:rgba(47,58,43,.55);color:#fff;font-size:12px;border-radius:999px;padding:2px 10px}
+.thumbs{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 6px;scrollbar-width:none}
+.thumbs::-webkit-scrollbar{display:none}
+.thumbs img{width:62px;height:62px;border-radius:10px;object-fit:cover;flex:0 0 auto;cursor:pointer;opacity:.55;border:2px solid transparent}
+.thumbs img.on{opacity:1;border-color:var(--accent)}
+/* location */
+.venue{font-family:'Gowun Batang',serif;font-size:18px;font-weight:700}
+.addr{color:var(--muted);font-size:14.5px}
+#map{margin:20px 0 14px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#E7EAE0;min-height:260px;display:flex;align-items:center;justify-content:center}
+#map a{color:var(--accent)}
+.btnrow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.btn{display:block;text-align:center;background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:11px 4px;font-size:14px;text-decoration:none;cursor:pointer;font-family:inherit}
+.btn:active{background:#ECEFE2}
+/* contact */
+.contact-row{display:flex;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:10px;text-align:left}
+.contact-row .who{font-size:15px}
+.contact-row .who small{color:var(--muted);margin-right:8px}
+.icons{display:flex;gap:10px}
+.iconbtn{width:42px;height:42px;border-radius:50%;background:#E9EDE0;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:19px}
+/* account */
+.acct{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:10px;text-align:left}
+.acct .bank{font-size:13px;color:var(--muted)}
+.acct .num{font-size:17px;letter-spacing:.02em;user-select:text;-webkit-user-select:text;margin:2px 0 10px;word-break:break-all}
+.copybtn{background:var(--accent);color:#fff;border:none;border-radius:10px;padding:9px 16px;font-family:inherit;font-size:14px;cursor:pointer}
+/* guestbook */
+.gb-item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px;text-align:left}
+.gb-item .from{font-size:13px;color:var(--accent)}
+.gb-item .msg{font-size:15px;white-space:pre-wrap;word-break:break-word}
+input,textarea,select{width:100%;border:1px solid var(--line);border-radius:12px;background:#fff;padding:12px 14px;font-family:inherit;font-size:15px;color:var(--ink);margin-bottom:10px}
+textarea{resize:vertical;min-height:84px}
+.submit{width:100%;background:var(--accent);color:#fff;border:none;border-radius:12px;padding:14px;font-family:inherit;font-size:16px;cursor:pointer}
+.empty{color:var(--muted);font-size:14px;padding:10px 0}
+footer{text-align:center;padding:54px 0 10px;color:var(--muted);font-size:14px}
+footer .big{font-family:'Gowun Batang',serif;font-size:18px;color:var(--ink)}
+.credit{font-size:11.5px;margin-top:26px}
+.credit a{color:var(--muted)}
+/* rsvp popup */
+#rsvpBack{position:fixed;inset:0;background:rgba(47,58,43,.45);z-index:80;display:none;align-items:center;justify-content:center;padding:20px}
+#rsvpBack.show{display:flex}
+.rsvp{background:var(--bg);border-radius:20px;max-width:400px;width:100%;max-height:92vh;overflow-y:auto;padding:28px 24px;position:relative;text-align:center}
+.rsvp h3{font-family:'Gowun Batang',serif;font-size:21px;margin-bottom:4px}
+.rsvp .sub{color:var(--muted);font-size:13.5px;margin-bottom:18px}
+.rsvp .close{position:absolute;top:12px;right:14px;border:none;background:none;font-size:20px;color:var(--muted);cursor:pointer}
+.chips{display:flex;gap:8px;margin-bottom:12px}
+.chip{flex:1;border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 4px;font-family:inherit;font-size:14.5px;color:var(--ink);cursor:pointer}
+.chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.label{text-align:left;font-size:13px;color:var(--muted);margin:4px 0 6px}
+#toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;border-radius:999px;padding:10px 20px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:90;white-space:nowrap}
+#toast.show{opacity:1;transform:translateX(-50%)}
+</style>
+</head>
+<body>
+<div id="petals"></div>
+<button id="musicBtn" class="off" type="button" aria-label="음악 켜기" aria-pressed="false"><span class="note" aria-hidden="true">♪</span></button>
+<div id="yt"></div>
+
+<div class="wrap">
+  <!-- 커버 -->
+  <section class="cover">
+    <div class="date">2027 · 03 · 27 · SAT</div>
+    <h1>봄날의 약속</h1>
+    <div class="names">김남우 ♥ 김도영</div>
+    <img class="main-photo" src="./assets/cover.webp" alt="김남우와 김도영" draggable="false">
+    <div class="when">2027년 3월 27일 토요일 오후 5시 30분</div>
+    <div class="where">대구스타디움컨벤션 야외 테라스 홀 3층</div>
+    <div class="dday" id="dday"></div>
+  </section>
+
+  <!-- 인사말 -->
+  <section class="greeting">
+    <div class="eyebrow">Invitation</div>
+    <h2>초대합니다</h2>
+    <p>늦가을에 처음 만나<br>함께한 모든 날이 봄 같았습니다.<br>그리고 다시 찾아온 진짜 봄날,<br>저희 두 사람이 부부가 됩니다.<br>앞으로의 모든 계절을<br>나란히 걸어갈 저희의 첫걸음을<br>따뜻한 마음으로 지켜봐 주세요.</p>
+    <div class="parents">
+      <div class="pcard"><div class="role">신랑</div><div class="who">김주경 · 송미경의 아들</div><div class="name">김남우</div></div>
+      <div class="pcard"><div class="role">신부</div><div class="who">김동조 · 박수선의 딸</div><div class="name">김도영</div></div>
+    </div>
+  </section>
+
+  <!-- 달력 -->
+  <section>
+    <div class="eyebrow">Calendar</div>
+    <h2>2027년 3월</h2>
+    <div class="cal"><table id="cal"></table></div>
+  </section>
+
+  <!-- 사진첩 -->
+  <section>
+    <div class="eyebrow">Gallery</div>
+    <h2>우리의 기록</h2>
+    <div class="stage">
+      <img id="stageImg" src="./assets/photos/01.webp" alt="웨딩 사진" draggable="false">
+      <button class="nav prev" id="prevBtn" type="button" aria-label="이전 사진">‹</button>
+      <button class="nav next" id="nextBtn" type="button" aria-label="다음 사진">›</button>
+      <div class="counter" id="counter">1 / 12</div>
+    </div>
+    <div class="thumbs" id="thumbs"></div>
+  </section>
+
+  <!-- 오시는 길 -->
+  <section>
+    <div class="eyebrow">Location</div>
+    <h2>오시는 길</h2>
+    <div class="venue">대구스타디움컨벤션 야외 테라스 홀 3층</div>
+    <div class="addr">대구 수성구 유니버시아드로 180</div>
+    <div id="map"><a href="https://map.kakao.com/link/map/대구스타디움컨벤션,35.8297517,128.6866385" target="_blank" rel="noopener">카카오맵에서 위치 보기</a></div>
+    <div class="btnrow">
+      <button class="btn" type="button" data-copy="대구 수성구 유니버시아드로 180">주소 복사</button>
+      <a class="btn" href="https://map.naver.com/p/search/대구스타디움컨벤션" target="_blank" rel="noopener">네이버지도</a>
+      <a class="btn" href="https://map.kakao.com/link/map/대구스타디움컨벤션,35.8297517,128.6866385" target="_blank" rel="noopener">카카오맵</a>
+    </div>
+  </section>
+
+  <!-- 연락하기 -->
+  <section>
+    <div class="eyebrow">Contact</div>
+    <h2>연락하기</h2>
+    <div id="contacts"></div>
+  </section>
+
+  <!-- 마음 전하실 곳 -->
+  <section>
+    <div class="eyebrow">Account</div>
+    <h2>마음 전하실 곳</h2>
+    <div id="accounts"></div>
+  </section>
+
+  <!-- 방명록 -->
+  <section>
+    <div class="eyebrow">Guestbook</div>
+    <h2>방명록</h2>
+    <div id="gbList"><div class="empty">방명록을 불러오는 중이에요…</div></div>
+    <form id="gbForm">
+      <input name="name" placeholder="이름" maxlength="20" required>
+      <textarea name="message" placeholder="축하 메시지를 남겨주세요" maxlength="500" required></textarea>
+      <button class="submit" type="submit">남기기</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="big">김남우 ♥ 김도영</div>
+    <div>2027년 3월 27일 토요일 오후 5:30</div>
+    <div>대구스타디움컨벤션 야외 테라스 홀 3층</div>
+    <div class="credit">Music by <a href="https://youtu.be/RS1pAEo81s4" target="_blank" rel="noopener">@브금통장</a> · Happy Forever</div>
+  </footer>
+</div>
+
+<!-- 참석 여부 팝업 -->
+<div id="rsvpBack">
+  <div class="rsvp">
+    <button class="close" id="rsvpClose" type="button" aria-label="닫기">✕</button>
+    <h3>참석 여부 전달</h3>
+    <div class="sub">2027년 3월 27일 토요일 오후 5시 30분</div>
+    <form id="rsvpForm">
+      <input name="name" placeholder="성함" maxlength="20" required>
+      <div class="label">어느 쪽 하객이신가요?</div>
+      <div class="chips" data-group="side">
+        <button type="button" class="chip on" data-v="신랑측">신랑측</button>
+        <button type="button" class="chip" data-v="신부측">신부측</button>
+      </div>
+      <div class="label">참석하시나요?</div>
+      <div class="chips" data-group="attend">
+        <button type="button" class="chip on" data-v="참석">참석</button>
+        <button type="button" class="chip" data-v="불참">불참</button>
+        <button type="button" class="chip" data-v="미정">미정</button>
+      </div>
+      <div class="label">식사하시나요?</div>
+      <div class="chips" data-group="meal">
+        <button type="button" class="chip on" data-v="식사함">식사함</button>
+        <button type="button" class="chip" data-v="식사 안 함">식사 안 함</button>
+      </div>
+      <div class="label">동행 인원 (본인 포함)</div>
+      <select name="companions">
+        <option>1명</option><option>2명</option><option>3명</option><option>4명</option><option>5명 이상</option>
+      </select>
+      <button class="submit" type="submit">전달하기</button>
+    </form>
+  </div>
+</div>
+<div id="toast"></div>
+
+<script>
+/* ===== 설정 ===== */
+// Google Apps Script 웹앱 배포 후 URL을 여기에 넣으세요.
+const APPS_SCRIPT_URL = "PASTE_APPS_SCRIPT_WEB_APP_URL_HERE";
+// 카카오맵 약도(지도 퍼가기) 코드 발급 후 timestamp/key를 넣으면 지도가 표시됩니다.
+const KAKAO_ROUGHMAP = { timestamp: "", key: "" };
+
+const $ = s => document.querySelector(s);
+function toast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),2200); }
+
+/* 벚꽃 꽃잎 */
+(function(){
+  const box=$('#petals');
+  for(let i=0;i<22;i++){
+    const p=document.createElement('div'); p.className='petal';
+    const s=8+Math.random()*9;
+    p.style.width=p.style.height=s+'px';
+    p.style.left=(Math.random()*105)+'%';
+    p.style.animationDuration=(7+Math.random()*8)+'s';
+    p.style.animationDelay=(-Math.random()*12)+'s';
+    box.appendChild(p);
+  }
+})();
+
+/* D-Day */
+(function(){
+  const target=new Date('2027-03-27T17:30:00+09:00');
+  const days=Math.ceil((new Date(target.toDateString())-new Date(new Date().toDateString()))/86400000);
+  $('#dday').textContent = days>0 ? '결혼식까지 D-'+days : days===0 ? '오늘 결혼합니다 💐' : '함께해 주셔서 감사합니다';
+})();
+
+/* 달력 (2027년 3월, 27일 토요일) */
+(function(){
+  let html='<tr><th>일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th></tr><tr>';
+  const first=new Date(2027,2,1).getDay();
+  for(let i=0;i<first;i++) html+='<td></td>';
+  for(let d=1;d<=31;d++){
+    html += d===27 ? '<td class="hit"><span>27</span></td>' : '<td>'+d+'</td>';
+    if((first+d)%7===0 && d<31) html+='</tr><tr>';
+  }
+  $('#cal').innerHTML=html+'</tr>';
+})();
+
+/* 사진첩 */
+const PHOTOS=12; let cur=0;
+const stage=$('#stageImg'), thumbs=$('#thumbs');
+for(let i=1;i<=PHOTOS;i++){
+  const n=String(i).padStart(2,'0');
+  const t=document.createElement('img');
+  t.src='./assets/thumbs/'+n+'.webp'; t.alt='사진 '+i; t.loading='lazy';
+  t.onclick=()=>show(i-1);
+  thumbs.appendChild(t);
+}
+function show(i){
+  cur=(i+PHOTOS)%PHOTOS;
+  const n=String(cur+1).padStart(2,'0');
+  stage.src='./assets/photos/'+n+'.webp';
+  $('#counter').textContent=(cur+1)+' / '+PHOTOS;
+  [...thumbs.children].forEach((t,j)=>t.classList.toggle('on',j===cur));
+  const el=thumbs.children[cur];
+  thumbs.scrollTo({left: el.offsetLeft - thumbs.clientWidth/2 + el.clientWidth/2, behavior:'smooth'});
+  // 이전·다음 사진 미리 불러오기
+  [cur-1,cur+1].forEach(j=>{ const im=new Image(); im.src='./assets/photos/'+String(((j+PHOTOS)%PHOTOS)+1).padStart(2,'0')+'.webp'; });
+}
+$('#prevBtn').onclick=()=>show(cur-1);
+$('#nextBtn').onclick=()=>show(cur+1);
+let touchX=null;
+stage.addEventListener('touchstart',e=>touchX=e.touches[0].clientX,{passive:true});
+stage.addEventListener('touchend',e=>{
+  if(touchX===null) return;
+  const dx=e.changedTouches[0].clientX-touchX;
+  if(Math.abs(dx)>45) show(cur+(dx<0?1:-1));
+  touchX=null;
+},{passive:true});
+show(0);
+
+/* 카카오맵 약도 */
+if(KAKAO_ROUGHMAP.timestamp && KAKAO_ROUGHMAP.key){
+  const id='daumRoughmapContainer'+KAKAO_ROUGHMAP.timestamp;
+  $('#map').innerHTML='<div id="'+id+'" class="root_daum_roughmap root_daum_roughmap_landing" style="width:100%"></div>';
+  const s=document.createElement('script');
+  s.src='https://ssl.daumcdn.net/dmaps/map_js_init/roughmapLoader.js';
+  s.onload=()=>new daum.roughmap.Lander({timestamp:KAKAO_ROUGHMAP.timestamp,key:KAKAO_ROUGHMAP.key,mapWidth:'100%',mapHeight:'260'}).render();
+  document.body.appendChild(s);
+}
+
+/* 연락처 */
+const CONTACTS=[
+  ['신랑','김남우','010-4551-6459'],['신랑 아버지','김주경','010-4878-5981'],['신랑 어머니','송미경','010-3280-1235'],
+  ['신부','김도영','010-6409-0947'],['신부 아버지','김동조','010-3532-0947'],['신부 어머니','박수선','010-3538-1005']
+];
+$('#contacts').innerHTML=CONTACTS.map(([role,name,tel])=>
+  '<div class="contact-row"><div class="who"><small>'+role+'</small>'+name+'</div>'+
+  '<div class="icons"><a class="iconbtn" href="tel:'+tel+'" aria-label="'+name+'에게 전화">📞</a>'+
+  '<a class="iconbtn" href="sms:'+tel+'" aria-label="'+name+'에게 문자">💬</a></div></div>').join('');
+
+/* 계좌 */
+const ACCOUNTS=[
+  ['신랑 김남우','국민은행','61760204038692'],
+  ['신부 김도영','iM뱅크','508120508807'],
+  ['신부 아버지 김동조','iM뱅크','037080349414']
+];
+$('#accounts').innerHTML=ACCOUNTS.map(([who,bank,num])=>
+  '<div class="acct"><div class="bank">'+who+' · '+bank+'</div><div class="num">'+num+'</div>'+
+  '<button class="copybtn" type="button" data-copy="'+num+'">계좌번호 복사</button></div>').join('');
+
+/* 복사 (카카오 인앱 대응: execCommand 우선) */
+function copyText(text){
+  const ta=document.createElement('textarea');
+  ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+  document.body.appendChild(ta); ta.focus(); ta.select(); ta.setSelectionRange(0,text.length);
+  let ok=false;
+  try{ ok=document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta);
+  if(ok){ toast('복사됐어요'); return; }
+  if(navigator.clipboard) navigator.clipboard.writeText(text).then(()=>toast('복사됐어요')).catch(()=>toast('복사에 실패했어요. 길게 눌러 복사해 주세요'));
+  else toast('복사에 실패했어요. 길게 눌러 복사해 주세요');
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-copy]');
+  if(b) copyText(b.dataset.copy);
+});
+
+/* Apps Script 연동 */
+const endpointReady = APPS_SCRIPT_URL && !APPS_SCRIPT_URL.startsWith('PASTE_');
+async function postData(payload){
+  if(!endpointReady) return false;
+  try{
+    await fetch(APPS_SCRIPT_URL,{method:'POST',mode:'no-cors',
+      headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)});
+    return true;
+  }catch(e){ return false; }
+}
+
+/* 방명록 */
+function esc(s){ return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+async function loadGuestbook(){
+  const list=$('#gbList');
+  if(!endpointReady){ list.innerHTML='<div class="empty">아직 방명록이 없어요. 첫 축하 메시지를 남겨주세요 💐</div>'; return; }
+  try{
+    const res=await fetch(APPS_SCRIPT_URL);
+    const data=await res.json();
+    const items=data.guestbook||[];
+    list.innerHTML = items.length
+      ? items.slice().reverse().map(g=>'<div class="gb-item"><div class="from">'+esc(g.name)+'</div><div class="msg">'+esc(g.message)+'</div></div>').join('')
+      : '<div class="empty">아직 방명록이 없어요. 첫 축하 메시지를 남겨주세요 💐</div>';
+  }catch(e){ list.innerHTML='<div class="empty">방명록을 불러오지 못했어요.</div>'; }
+}
+loadGuestbook();
+$('#gbForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const fd=new FormData(e.target);
+  const ok=await postData({type:'guestbook',name:fd.get('name'),message:fd.get('message')});
+  toast(ok?'방명록이 등록됐어요':'전송에 실패했어요. 잠시 후 다시 시도해 주세요');
+  if(ok){ e.target.reset(); setTimeout(loadGuestbook,1200); }
+});
+
+/* 참석 여부 팝업 (처음 한 번만) */
+const rsvpState={side:'신랑측',attend:'참석',meal:'식사함'};
+document.querySelectorAll('.chips').forEach(group=>{
+  group.addEventListener('click',e=>{
+    const chip=e.target.closest('.chip'); if(!chip) return;
+    group.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===chip));
+    rsvpState[group.dataset.group]=chip.dataset.v;
+  });
+});
+function closeRsvp(){ $('#rsvpBack').classList.remove('show'); localStorage.setItem('rsvpDone','1'); }
+if(!localStorage.getItem('rsvpDone')) setTimeout(()=>$('#rsvpBack').classList.add('show'),600);
+$('#rsvpClose').onclick=closeRsvp;
+$('#rsvpForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const fd=new FormData(e.target);
+  const ok=await postData({type:'rsvp',name:fd.get('name'),side:rsvpState.side,attend:rsvpState.attend,meal:rsvpState.meal,companions:fd.get('companions')});
+  closeRsvp();
+  toast(ok?'참석 여부가 전달되었어요. 감사합니다!':'전달에 실패했어요. 잠시 후 다시 시도해 주세요');
+});
+
+/* BGM: 유튜브 258~365초 구간 반복, 들어오면 자동재생 시도 */
+let player=null, playing=false, wantPlaying=true, loopTimer=null;
+const musicBtn=$('#musicBtn');
+function updateMusicBtn(){
+  musicBtn.classList.toggle('playing',playing);
+  musicBtn.classList.toggle('off',!playing);
+  musicBtn.setAttribute('aria-pressed',playing?'true':'false');
+  musicBtn.setAttribute('aria-label',playing?'음악 끄기':'음악 켜기');
+}
+function startLoopTimer(){
+  clearInterval(loopTimer);
+  loopTimer=setInterval(()=>{ if(playing && player && player.getCurrentTime()>=364.7){ player.seekTo(258,true); } },300);
+}
+function startMusic(){
+  if(!player || !player.playVideo) return;
+  const t=player.getCurrentTime();
+  if(t<258 || t>=365) player.seekTo(258,true);
+  player.playVideo();
+}
+/* 자동재생이 막히면 첫 터치/클릭/키 입력 때 시작 */
+function firstGesture(e){
+  if(e.target && e.target.closest && e.target.closest('#musicBtn')) return;
+  disarmFirstGesture();
+  if(wantPlaying && !playing) startMusic();
+}
+function armFirstGesture(){
+  document.addEventListener('pointerdown',firstGesture,true);
+  document.addEventListener('keydown',firstGesture,true);
+}
+function disarmFirstGesture(){
+  document.removeEventListener('pointerdown',firstGesture,true);
+  document.removeEventListener('keydown',firstGesture,true);
+}
+armFirstGesture();
+const tag=document.createElement('script'); tag.src='https://www.youtube.com/iframe_api';
+document.body.appendChild(tag);
+window.onYouTubeIframeAPIReady=function(){
+  player=new YT.Player('yt',{videoId:'RS1pAEo81s4',
+    playerVars:{start:258,end:365,controls:0,playsinline:1,rel:0,autoplay:1},
+    events:{
+      onReady:()=>{ if(wantPlaying) startMusic(); },
+      onStateChange:e=>{
+        if(e.data===YT.PlayerState.PLAYING){
+          playing=true; updateMusicBtn(); startLoopTimer(); disarmFirstGesture();
+        }else if(e.data===YT.PlayerState.PAUSED){
+          playing=false; updateMusicBtn(); clearInterval(loopTimer);
+          if(wantPlaying) armFirstGesture();
+        }else if(e.data===YT.PlayerState.ENDED && wantPlaying){
+          player.seekTo(258,true); player.playVideo();
+        }
+      }
+    }});
+};
+musicBtn.onclick=function(){
+  wantPlaying=!wantPlaying;
+  if(wantPlaying){
+    if(!player || !player.playVideo){ toast('음악을 불러오는 중이에요'); armFirstGesture(); return; }
+    disarmFirstGesture();
+    startMusic();
+  }else{
+    playing=false; updateMusicBtn(); disarmFirstGesture(); clearInterval(loopTimer);
+    if(player && player.pauseVideo) player.pauseVideo();
+  }
+};
+updateMusicBtn();
+</script>
+</body>
+</html>
