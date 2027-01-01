@@ -176,20 +176,18 @@ body.locked{overflow:hidden}
 
   <!-- 사진첩 -->
   <section>
-    <div class="eyebrow">Gallery</div>
     <div class="gal-head"><h2>우리의 기록</h2><div class="dday" id="dday"></div></div>
     <div class="stage">
       <img id="stageImg" src="./assets/photos/01.webp" alt="웨딩 사진" draggable="false">
       <button class="nav prev" id="prevBtn" type="button" aria-label="이전 사진">‹</button>
       <button class="nav next" id="nextBtn" type="button" aria-label="다음 사진">›</button>
-      <div class="counter" id="counter">1 / 12</div>
+      
     </div>
     <div class="thumbs" id="thumbs"></div>
   </section>
 
   <!-- 오시는 길 -->
   <section>
-    <div class="eyebrow">Location</div>
     <h2>오시는 길</h2>
     <div class="venue">대구스타디움컨벤션 야외 테라스 홀 3층</div>
     <div class="addr">대구 수성구 유니버시아드로 180</div>
@@ -207,21 +205,18 @@ body.locked{overflow:hidden}
 
   <!-- 연락하기 -->
   <section>
-    <div class="eyebrow">Contact</div>
     <h2>연락하기</h2>
     <div id="contacts"></div>
   </section>
 
   <!-- 마음 전하실 곳 -->
   <section>
-    <div class="eyebrow">Account</div>
     <h2>마음 전하실 곳</h2>
     <div id="accounts"></div>
   </section>
 
   <!-- 방명록 -->
   <section>
-    <div class="eyebrow">Guestbook</div>
     <h2>방명록</h2>
     <div id="gbList"><div class="empty">방명록을 불러오는 중이에요…</div></div>
     <form id="gbForm" class="gb-form">
@@ -320,7 +315,7 @@ function show(i){
   const n=String(cur+1).padStart(2,'0');
   stage.src='./assets/photos/'+n+'.webp';
   stage.parentElement.style.aspectRatio=(cur===2||cur===10)?'1080/771':'1029/1440';
-  $('#counter').textContent=(cur+1)+' / '+PHOTOS;
+  
   [...thumbs.children].forEach((t,j)=>t.classList.toggle('on',j===cur));
   const el=thumbs.children[cur];
   thumbs.scrollTo({left: el.offsetLeft - thumbs.clientWidth/2 + el.clientWidth/2, behavior:'smooth'});
