@@ -154,13 +154,6 @@ footer .big{font-family:'Gowun Batang',serif;font-size:18px;color:var(--ink2)}
     </div>
   </section>
 
-  <!-- 달력 -->
-  <section>
-    <div class="eyebrow">Calendar</div>
-    <h2>2027년 3월</h2>
-    <div class="cal"><table id="cal"></table></div>
-  </section>
-
   <!-- 사진첩 -->
   <section>
     <div class="eyebrow">Gallery</div>
@@ -286,18 +279,6 @@ function toast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('sh
   const target=new Date('2027-03-27T17:30:00+09:00');
   const days=Math.ceil((new Date(target.toDateString())-new Date(new Date().toDateString()))/86400000);
   $('#dday').textContent = days>0 ? '결혼식까지 D-'+days : days===0 ? '오늘 결혼합니다 💐' : '함께해 주셔서 감사합니다';
-})();
-
-/* 달력 (2027년 3월, 27일 토요일) */
-(function(){
-  let html='<tr><th>일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th></tr><tr>';
-  const first=new Date(2027,2,1).getDay();
-  for(let i=0;i<first;i++) html+='<td></td>';
-  for(let d=1;d<=31;d++){
-    html += d===27 ? '<td class="hit"><span>27</span></td>' : '<td>'+d+'</td>';
-    if((first+d)%7===0 && d<31) html+='</tr><tr>';
-  }
-  $('#cal').innerHTML=html+'</tr>';
 })();
 
 /* 사진첩 */
