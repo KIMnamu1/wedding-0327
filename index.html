@@ -90,7 +90,9 @@ h2::after{content:'';display:block;width:28px;height:1px;background:var(--accent
 .icons{display:flex;gap:10px}
 .iconbtn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:18px}
 .iconbtn.tel{background:var(--accent);color:#fff}
-.iconbtn.sms{background:#fff;border:1px solid var(--line)}
+.iconbtn.sms{background:#fff;border:1px solid var(--line);color:var(--accent)}
+.side-label{text-align:left;font-size:13px;color:var(--muted);margin:18px 0 8px}
+.side-label:first-child{margin-top:0}
 .acct{background:#F3F4EE;border-radius:18px;padding:16px;margin-bottom:10px;text-align:left}
 .acct summary{cursor:pointer;font-size:15px;color:var(--ink);list-style:none;display:flex;justify-content:space-between;align-items:center}
 .acct summary::-webkit-details-marker{display:none}
@@ -325,14 +327,17 @@ if(KAKAO_ROUGHMAP.timestamp && KAKAO_ROUGHMAP.key){
 }
 
 /* 연락처 */
-const CONTACTS=[
-  ['신랑','김남우','010-4551-6459'],['신랑 아버지','김주경','010-4878-5981'],['신랑 어머니','송미경','010-3280-1235'],
-  ['신부','김도영','010-6409-0947'],['신부 아버지','김동조','010-3532-0947'],['신부 어머니','박수선','010-3538-1005']
+const CONTACT_GROUPS=[
+  ['신랑측',[['신랑','김남우','010-4551-6459'],['아버지','김주경','010-4878-5981'],['어머니','송미경','010-3280-1235']]],
+  ['신부측',[['신부','김도영','010-6409-0947'],['아버지','김동조','010-3532-0947'],['어머니','박수선','010-3538-1005']]]
 ];
-$('#contacts').innerHTML=CONTACTS.map(([role,name,tel])=>
+const PHONE_SVG='<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg>';
+const SMS_SVG='<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Zm-9 9H7V9h4v2Zm6 0h-4V9h4v2Z"/></svg>';
+$('#contacts').innerHTML=CONTACT_GROUPS.map(([side,list])=>
+  '<div class="side-label">'+side+'</div>'+list.map(([role,name,tel])=>
   '<div class="contact-row"><div class="who"><small>'+role+'</small>'+name+'</div>'+
-  '<div class="icons"><a class="iconbtn tel" href="tel:'+tel+'" aria-label="'+name+'에게 전화">📞</a>'+
-  '<a class="iconbtn sms" href="sms:'+tel+'" aria-label="'+name+'에게 문자">💬</a></div></div>').join('');
+  '<div class="icons"><a class="iconbtn tel" href="tel:'+tel+'" aria-label="'+name+'에게 전화">'+PHONE_SVG+'</a>'+
+  '<a class="iconbtn sms" href="sms:'+tel+'" aria-label="'+name+'에게 문자">'+SMS_SVG+'</a></div></div>').join('')).join('');
 
 /* 계좌 */
 const ACCOUNTS=[
