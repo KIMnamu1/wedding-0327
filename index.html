@@ -67,7 +67,7 @@ h2::after{content:'';display:block;width:28px;height:1px;background:var(--accent
 .gal-head{text-align:center}
 .gal-head h2{font-size:24px;margin-bottom:4px}
 .dday{font-family:'Gaegu',cursive;font-size:18px;font-weight:700;color:var(--accent);margin-bottom:16px}
-.stage{position:relative;border-radius:24px;overflow:hidden;background:#E7EAE0;aspect-ratio:3/4;border:1px solid var(--line)}
+.stage{position:relative;border-radius:24px;overflow:hidden;background:transparent;aspect-ratio:1029/1440;border:1px solid var(--line)}
 .stage img{width:100%;height:100%;object-fit:contain;display:block;user-select:none;-webkit-user-drag:none}
 .nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;padding:0 0 3px;display:flex;align-items:center;justify-content:center;border-radius:50%;border:none;background:rgba(47,58,43,.45);color:#fff;font-family:inherit;font-size:24px;cursor:pointer;line-height:1}
 .nav:active{background:rgba(47,58,43,.65)}
@@ -306,6 +306,7 @@ function show(i){
   cur=(i+PHOTOS)%PHOTOS;
   const n=String(cur+1).padStart(2,'0');
   stage.src='./assets/photos/'+n+'.webp';
+  stage.parentElement.style.aspectRatio=(cur===2||cur===10)?'1080/771':'1029/1440';
   $('#counter').textContent=(cur+1)+' / '+PHOTOS;
   [...thumbs.children].forEach((t,j)=>t.classList.toggle('on',j===cur));
   const el=thumbs.children[cur];
