@@ -179,7 +179,11 @@ footer .big{font-family:'Gowun Batang',serif;font-size:18px;color:var(--ink2)}
     <h2>오시는 길</h2>
     <div class="venue">대구스타디움컨벤션 야외 테라스 홀 3층</div>
     <div class="addr">대구 수성구 유니버시아드로 180</div>
-    <div id="map"><a href="https://map.kakao.com/link/map/대구스타디움컨벤션,35.8297517,128.6866385" target="_blank" rel="noopener">카카오맵에서 위치 보기</a></div>
+    <div id="map"><div id="daumRoughmapContainer1798809134271" class="root_daum_roughmap root_daum_roughmap_landing" style="width:100%"></div></div>
+    <script charset="UTF-8" class="daum_roughmap_loader_script" src="https://ssl.daumcdn.net/dmaps/map_js_init/roughmapLoader.js"></script>
+    <script charset="UTF-8">
+      new daum.roughmap.Lander({timestamp:"1798809134271",key:"72o2taepadv",mapWidth:"640",mapHeight:"360"}).render();
+    </script>
     <div class="btnrow">
       <button class="btn" type="button" data-copy="대구 수성구 유니버시아드로 180">주소 복사</button>
       <a class="btn" href="https://map.naver.com/p/search/대구스타디움컨벤션" target="_blank" rel="noopener">네이버지도</a>
@@ -320,15 +324,6 @@ stage.addEventListener('touchend',e=>{
 },{passive:true});
 show(0);
 
-/* 카카오맵 약도 */
-if(KAKAO_ROUGHMAP.timestamp && KAKAO_ROUGHMAP.key){
-  const id='daumRoughmapContainer'+KAKAO_ROUGHMAP.timestamp;
-  $('#map').innerHTML='<div id="'+id+'" class="root_daum_roughmap root_daum_roughmap_landing" style="width:100%"></div>';
-  const s=document.createElement('script');
-  s.src='https://t1.kakaocdn.net/kakaomapweb/roughmap/loader/prod/roughmapLoader.js';
-  s.onload=()=>new daum.roughmap.Lander({timestamp:KAKAO_ROUGHMAP.timestamp,key:KAKAO_ROUGHMAP.key,mapWidth:String(Math.min(640,$('#map').clientWidth||360)),mapHeight:'260'}).render();
-  document.body.appendChild(s);
-}
 
 /* 연락처 */
 const CONTACT_GROUPS=[
