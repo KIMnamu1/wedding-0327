@@ -51,7 +51,8 @@ h2::after{content:'';display:block;width:28px;height:1px;background:var(--accent
 .cover .names{font-family:'Gowun Batang',serif;font-size:28px;font-weight:700;color:var(--ink2);line-height:1.4}
 .cover .when{font-family:'Gowun Batang',serif;font-size:16px;letter-spacing:.08em;margin-top:10px;color:var(--ink)}
 .cover .where{display:inline-block;margin-top:14px;background:#F3F4EE;color:var(--muted);font-size:13.5px;border-radius:999px;padding:7px 16px}
-.greeting p{font-size:15px;line-height:1.75;color:var(--ink)}
+.greeting p{font-size:15px;line-height:1.75;color:var(--ink);margin:0 0 22px}
+.greeting p:last-of-type{margin-bottom:0}
 .parents{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
 .pcard{background:#F3F4EE;border-radius:18px;padding:18px 6px;display:flex;flex-direction:column;justify-content:center;min-height:112px}
 .pcard .role{font-size:12px;color:var(--accent);letter-spacing:.2em}
@@ -143,12 +144,13 @@ footer .big{font-family:'Gowun Batang',serif;font-size:18px;color:var(--ink2)}
 
   <!-- 인사말 -->
   <section class="greeting">
-    <div class="eyebrow">Invitation</div>
-    <h2>초대합니다</h2>
-    <p>늦가을에 처음 만나<br>함께한 모든 날이 봄 같았습니다.<br>그리고 다시 찾아온 진짜 봄날,<br>저희 두 사람이 부부가 됩니다.<br>앞으로의 모든 계절을<br>나란히 걸어갈 저희의 첫걸음을<br>따뜻한 마음으로 지켜봐 주세요.</p>
+    <h2>봄날의 약속</h2>
+    <p>늦가을에 처음 만나<br>함께한 모든 날이 봄 같았습니다.</p>
+    <p>그리고 다시 찾아온 진짜 봄날,<br>저희 두 사람이 부부가 됩니다.</p>
+    <p>앞으로의 모든 계절을<br>나란히 걸어갈 저희의 첫걸음을<br>따뜻한 마음으로 지켜봐 주세요.</p>
     <div class="parents">
-      <div class="pcard"><div class="role">신랑</div><div class="who">김주경 · 송미경의 아들</div><div class="name">김남우</div></div>
-      <div class="pcard"><div class="role">신부</div><div class="who">김동조 · 박수선의 딸</div><div class="name">김도영</div></div>
+      <div class="pcard"><div class="role">신랑</div><div class="name">김남우</div><div class="who">김주경·송미경의 아들</div></div>
+      <div class="pcard"><div class="role">신부</div><div class="name">김도영</div><div class="who">김동조·박수선의 딸</div></div>
     </div>
   </section>
 
