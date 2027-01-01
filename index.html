@@ -327,7 +327,7 @@ if(KAKAO_ROUGHMAP.timestamp && KAKAO_ROUGHMAP.key){
   $('#map').innerHTML='<div id="'+id+'" class="root_daum_roughmap root_daum_roughmap_landing" style="width:100%"></div>';
   const s=document.createElement('script');
   s.src='https://t1.kakaocdn.net/kakaomapweb/roughmap/loader/prod/roughmapLoader.js';
-  s.onload=()=>new daum.roughmap.Lander({timestamp:KAKAO_ROUGHMAP.timestamp,key:KAKAO_ROUGHMAP.key,mapWidth:'100%',mapHeight:'260'}).render();
+  s.onload=()=>new daum.roughmap.Lander({timestamp:KAKAO_ROUGHMAP.timestamp,key:KAKAO_ROUGHMAP.key,mapWidth:String(Math.min(640,$('#map').clientWidth||360)),mapHeight:'260'}).render();
   document.body.appendChild(s);
 }
 
